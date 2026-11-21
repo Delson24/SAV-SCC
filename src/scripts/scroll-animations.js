@@ -77,16 +77,16 @@ function orchestrateHomepageHero() {
   const title = heroSection.querySelector('.hero-m1-title');
   const lead = heroSection.querySelector('.hero-m1-lead');
   const actions = heroSection.querySelectorAll('.hero-m1-actions > *');
-  const pillarsBar = heroSection.querySelector('.hero-m1-pillars-bar');
+  const ocamBar = heroSection.querySelector('.hero-m1-ocam-bar');
 
   // Inicializar estados antes da sequência de entrada
   if (eyebrow) eyebrow.classList.add('reveal-init');
   if (title) title.classList.add('reveal-init');
   if (lead) lead.classList.add('reveal-init');
   actions.forEach(btn => btn.classList.add('reveal-init'));
-  if (pillarsBar) pillarsBar.classList.add('reveal-init');
+  if (ocamBar) ocamBar.classList.add('reveal-init');
 
-  // Passo 1 (60 ms): Imagem de Maputo assenta de 1.05 para 1.0 e etiqueta com linha desenha-se
+  // Passo 1 (60 ms): Imagem de fundo assenta e etiqueta com linha desenha-se
   setTimeout(() => {
     if (bgMedia) bgMedia.classList.add('is-settled');
     if (eyebrow) eyebrow.classList.add('is-revealed');
@@ -112,9 +112,9 @@ function orchestrateHomepageHero() {
     }, 600 + idx * 100);
   });
 
-  // Passo 5 (850 ms): Barra das 3 âncoras desenha a linha superior e revela RIGOR, CONFIDENCIALIDADE, PROXIMIDADE
+  // Passo 5 (850 ms): Barra OCAM desenha a linha superior e revela credencial
   setTimeout(() => {
-    if (pillarsBar) pillarsBar.classList.add('is-revealed');
+    if (ocamBar) ocamBar.classList.add('is-revealed');
   }, 850);
 }
 

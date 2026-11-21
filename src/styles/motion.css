@@ -322,45 +322,43 @@
   transform: translateY(0) !important;
 }
 
-.hero-m1-pillars-bar {
+/* Barra OCAM integrada no Hero — Animação de entrada */
+.hero-m1-ocam-bar {
   position: relative;
 }
 
-.hero-m1-pillars-bar::before {
+.hero-m1-ocam-bar::before {
   content: '';
   position: absolute;
   top: 0;
   left: 0;
   right: 0;
   height: 1px;
-  background-color: rgba(255, 255, 255, 0.14);
+  background-color: rgba(255, 255, 255, 0.1);
   transform-origin: left center;
   transition: transform 700ms var(--ease-in-out);
 }
 
-.hero-m1-pillars-bar.reveal-init::before {
+.hero-m1-ocam-bar.reveal-init::before {
   transform: scaleX(0);
 }
 
-.hero-m1-pillars-bar.is-revealed::before {
+.hero-m1-ocam-bar.is-revealed::before {
   transform: scaleX(1);
 }
 
-.hero-m1-pillars-bar.reveal-init .hero-m1-pillar-item {
+.hero-m1-ocam-bar.reveal-init .hero-m1-ocam-inner {
   opacity: 0;
   transform: translateY(12px);
   transition: opacity 700ms var(--ease-out),
               transform 700ms var(--ease-out);
+  transition-delay: 150ms;
 }
 
-.hero-m1-pillars-bar.is-revealed .hero-m1-pillar-item {
+.hero-m1-ocam-bar.is-revealed .hero-m1-ocam-inner {
   opacity: 1 !important;
   transform: translateY(0) !important;
 }
-
-.hero-m1-pillars-bar.is-revealed .hero-m1-pillar-item:nth-child(1) { transition-delay: 100ms; }
-.hero-m1-pillars-bar.is-revealed .hero-m1-pillar-item:nth-child(2) { transition-delay: 200ms; }
-.hero-m1-pillars-bar.is-revealed .hero-m1-pillar-item:nth-child(3) { transition-delay: 300ms; }
 
 /* ==========================================================================
    3. Proposta de Valor — Comparativo & Pilares
