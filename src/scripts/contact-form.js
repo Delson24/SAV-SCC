@@ -104,7 +104,7 @@ export function initContactForm() {
 
     // Preparar URL de WhatsApp com mensagem pré-formatada para contingência
     const encodedWhatsappText = encodeURIComponent(
-      `Olá SAV-SCC, o meu nome é ${payload.nome}${payload.empresa ? ` da empresa ${payload.empresa}` : ''}. ` +
+      `Olá SAV-SCC, SU, LDA., o meu nome é ${payload.nome}${payload.empresa ? ` da empresa ${payload.empresa}` : ''}. ` +
       `Gostaria de agendar uma reunião comercial sobre ${payload.servico}.\n\nDescrição: ${payload.mensagem}`
     );
     const whatsappFallbackUrl = `https://wa.me/258828210526?text=${encodedWhatsappText}`;
@@ -132,7 +132,7 @@ export function initContactForm() {
                 <strong style="font-size: var(--font-size-base); color: #14532d;">Pedido de Reunião Enviado com Sucesso!</strong>
               </div>
               <p style="margin: 0; color: #166534; font-size: var(--font-size-xs); line-height: 1.5;">
-                Obrigado pelo seu contacto. A equipa da SAV-SCC analisará os dados da sua empresa e responderá com brevidade através do contacto indicado.
+                Obrigado pelo seu contacto. A equipa da SAV-SCC, SU, LDA. analisará os dados da sua empresa e responderá com brevidade através do contacto indicado.
               </p>
             </div>
           `;

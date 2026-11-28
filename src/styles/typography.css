@@ -1,6 +1,12 @@
 /**
- * SAV-SCC — Tipografia e Hierarquia Visual
+ * SAV-SCC — Tipografia, Hierarquia Visual e Uniformização Editorial
+ * Família padrão: Bell MT (com fallbacks Playfair Display, Lora, Georgia, Times New Roman, serif)
+ * Exceções funcionais de UI (sem serifa): Plus Jakarta Sans
  */
+
+/* ==========================================================================
+   1. Títulos e Subtítulos
+   ========================================================================== */
 
 h1,
 h2,
@@ -36,10 +42,19 @@ h4 {
   margin-bottom: var(--space-2);
 }
 
+/* ==========================================================================
+   2. Parágrafos e Conteúdo Editorial
+   ========================================================================== */
+
 p {
+  font-family: var(--font-family-base);
   color: var(--color-neutral-600);
   line-height: var(--line-height-relaxed);
   margin-bottom: var(--space-4);
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
+  -webkit-hyphens: auto;
 }
 
 p:last-child {
@@ -47,9 +62,74 @@ p:last-child {
 }
 
 .text-lead {
+  font-family: var(--font-family-base);
   font-size: var(--font-size-lg);
   line-height: var(--line-height-normal);
   color: var(--color-neutral-700);
+}
+
+/* ==========================================================================
+   3. Blocos Institucionais e Justificação Rigorosa
+   ========================================================================== */
+
+.about-purpose-text p,
+.about-recognition-text,
+.about-mv-desc,
+.about-value-content p,
+.about-values-sticky p,
+.about-target-info p,
+.about-target-card p,
+.service-m2-item-desc,
+.service-detail-desc,
+.service-band-desc,
+.service-card p,
+.value-prop-desc,
+.compare-card p,
+.pillars-grid-2x2 p,
+.cta-banner-desc {
+  font-family: var(--font-family-base);
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+
+/* ==========================================================================
+   4. Exceções Funcionais de UI (Tipografia Sem Serifa)
+   Botões, Menus de Navegação, Badges, Tags, Metadados e Telefones
+   ========================================================================== */
+
+button,
+input,
+optgroup,
+select,
+textarea,
+.btn,
+.btn-primary,
+.btn-secondary,
+.btn-outline,
+.btn-text,
+.btn-hero-solid,
+.hero-m1-link,
+.hero-m1-ocam-btn,
+.nav-link,
+.nav-item,
+.nav-toggle,
+.text-eyebrow,
+.mockup-eyebrow,
+.hero-m1-tag,
+.hero-m1-ocam-reg,
+.badge,
+.pill,
+.tag,
+[class*="-badge"],
+[class*="-tag"],
+.footer-btn-maps,
+.contact-phone,
+.contact-card-phone,
+.about-value-num,
+.site-header--homepage .site-logo-text {
+  font-family: var(--font-family-sans);
 }
 
 .text-eyebrow {
@@ -66,8 +146,41 @@ p:last-child {
   margin-bottom: var(--space-3);
 }
 
+/* Exceções de alinhamento */
+.text-left,
+.hero-m1-lead,
+.footer-desc,
+.footer-bottom,
+.nav-menu p {
+  text-align: left;
+  hyphens: manual;
+}
+
 .text-center {
   text-align: center;
+}
+
+/* ==========================================================================
+   5. Adaptação Responsiva Mobile (<480px)
+   Evitar "rios de espaço em branco" mantendo justificação em textos institucionais
+   ========================================================================== */
+
+@media (max-width: 480px) {
+  p {
+    text-align: left;
+  }
+
+  .about-purpose-text p,
+  .about-recognition-text,
+  .about-mv-desc,
+  .about-value-content p,
+  .about-target-card p,
+  .service-detail-desc,
+  .value-prop-desc {
+    text-align: justify;
+    text-justify: inter-word;
+    hyphens: auto;
+  }
 }
 
 .sr-only {

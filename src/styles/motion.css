@@ -57,11 +57,18 @@
   display: block;
   overflow: hidden;
   line-height: inherit;
+  padding-bottom: 0.25em;
+  margin-bottom: -0.25em;
+}
+
+.line-inner {
+  display: block;
+  padding-bottom: 0.05em;
 }
 
 .line-inner.reveal-init {
   display: block;
-  transform: translateY(105%);
+  transform: translateY(calc(105% + 0.25em));
   transition: transform 900ms var(--ease-out);
   will-change: transform;
 }
@@ -325,26 +332,6 @@
 /* Barra OCAM integrada no Hero — Animação de entrada */
 .hero-m1-ocam-bar {
   position: relative;
-}
-
-.hero-m1-ocam-bar::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 1px;
-  background-color: rgba(255, 255, 255, 0.1);
-  transform-origin: left center;
-  transition: transform 700ms var(--ease-in-out);
-}
-
-.hero-m1-ocam-bar.reveal-init::before {
-  transform: scaleX(0);
-}
-
-.hero-m1-ocam-bar.is-revealed::before {
-  transform: scaleX(1);
 }
 
 .hero-m1-ocam-bar.reveal-init .hero-m1-ocam-inner {

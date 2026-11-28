@@ -14,6 +14,10 @@
   --color-primary-100: #e2e8f0; /* Cinzento claro neutro */
   --color-primary-50:  #f8fafc; /* Cinzento muito claro neutro */
 
+  /* Cores de Destaque / Accent */
+  --color-accent:       #38bdf8;
+  --color-accent-hover: #0284c7;
+
   /* Cores Secundárias - Cinzentos Institucionais */
   --color-neutral-900: #0f172a;
   --color-neutral-800: #1e293b;
@@ -33,9 +37,10 @@
   --color-warning: #b45309;
   --color-info:    #002855;
 
-  --font-family-base: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-  --font-family-heading: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --font-family-serif: 'Lora', Georgia, 'Times New Roman', serif;
+  --font-family-base: 'Bell MT', 'Playfair Display', 'Lora', Georgia, 'Times New Roman', serif;
+  --font-family-heading: 'Bell MT', 'Playfair Display', 'Lora', Georgia, 'Times New Roman', serif;
+  --font-family-serif: 'Bell MT', 'Playfair Display', 'Lora', Georgia, 'Times New Roman', serif;
+  --font-family-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
 
   /* Escala Tipográfica Fluida */
   --font-size-xs:   0.75rem;    /* 12px */
