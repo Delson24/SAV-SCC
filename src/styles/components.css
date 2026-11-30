@@ -1335,6 +1335,49 @@ html.js-active .pillars-asymmetric-grid.is-visible .pillar-card-asymmetric {
   margin-bottom: var(--space-4);
 }
 
+.contact-quick-secondary {
+  font-size: var(--font-size-xs);
+  color: var(--color-neutral-600);
+  margin-top: calc(var(--space-2) * -1);
+  margin-bottom: var(--space-4);
+  line-height: var(--line-height-normal);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.contact-quick-secondary a {
+  color: var(--color-primary-800);
+  font-weight: var(--font-weight-semibold);
+  text-decoration: none;
+  display: inline-block;
+  padding: 2px 0;
+  transition: color var(--transition-fast);
+}
+
+.contact-quick-secondary a:hover,
+.contact-quick-secondary a:focus-visible {
+  color: var(--color-primary-600);
+  text-decoration: underline;
+}
+
+.contact-quick-social-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.contact-quick-social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 2px 0;
+}
+
+.contact-quick-social-link svg {
+  flex-shrink: 0;
+}
+
 .contact-quick-card.is-highlighted .contact-quick-val {
   color: var(--color-white);
   font-size: var(--font-size-lg);
@@ -1707,6 +1750,23 @@ textarea.form-control {
 .footer-contact-item a:focus-visible {
   color: var(--color-white);
   text-decoration: underline;
+}
+
+.footer-phone-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.footer-phone-secondary {
+  font-size: var(--font-size-xs);
+  color: var(--color-neutral-300) !important;
+  display: inline-block;
+  padding: 2px 0;
+}
+
+.footer-phone-tag {
+  color: var(--color-neutral-400);
 }
 
 .footer-btn-maps {
